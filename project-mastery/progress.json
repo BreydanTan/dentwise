@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2025-11-16T01:00:00Z",
-  "currentPhase": "specifications-generation",
+  "lastUpdated": "2025-11-17T02:00:00Z",
+  "currentPhase": "completed",
   "completedPhases": [
     "project-overview",
     "database-analysis",
@@ -8,12 +8,14 @@
     "frontend-analysis",
     "security-analysis",
     "deployment-analysis",
-    "prompts-generation"
+    "prompts-generation",
+    "specifications-generation",
+    "teaching-guide-generation"
   ],
-  "nextPhase": "documentation-cn",
+  "nextPhase": "none",
   "filesAnalyzed": 127,
   "totalFiles": 127,
-  "percentComplete": 70,
+  "percentComplete": 100,
   "language": "both",
   "documentsGenerated": {
     "analysis": [
@@ -31,16 +33,51 @@
       "03-frontend-prompts.md",
       "04-integration-prompts.md"
     ],
-    "remaining": [
+    "specifications": [
       "PROJECT_SPEC_CN.md",
-      "PROJECT_SPEC_EN.md",
-      "teaching-guide (multiple files)"
+      "PROJECT_SPEC_EN.md"
+    ],
+    "teachingGuide": [
+      "00-learning-overview.md",
+      "01-architecture-visuals.md",
+      "02-concept-dictionary.md",
+      "03-stage1-foundation.md",
+      "04-stage2-skeleton.md",
+      "05-stage3-core-features.md",
+      "06-stage4-full-replication.md",
+      "07-stage5-extensions.md"
+    ],
+    "promptsLibrary": [
+      "basic-prompts.md",
+      "debugging-prompts.md",
+      "extension-prompts.md",
+      "scenario-prompts.md"
+    ],
+    "resources": [
+      "error-encyclopedia.md",
+      "debugging-flowchart.md",
+      "milestone-challenges.md",
+      "self-assessment-checklists.md"
     ]
   },
   "stats": {
-    "totalLinesGenerated": 8500,
-    "totalDocuments": 11,
-    "totalPrompts": 35,
-    "estimatedReadingTime": "4-6 hours"
+    "totalLinesGenerated": 15000,
+    "totalDocuments": 30,
+    "totalPrompts": 116,
+    "totalConcepts": 35,
+    "totalErrors": 20,
+    "totalChallenges": 6,
+    "totalAssessments": 161,
+    "estimatedReadingTime": "12-15 hours",
+    "estimatedLearningTime": "4-6 weeks"
+  },
+  "summary": {
+    "analysisFiles": 6,
+    "promptFiles": 5,
+    "specificationFiles": 2,
+    "teachingGuideFiles": 8,
+    "promptLibraryFiles": 4,
+    "resourceFiles": 4,
+    "totalFiles": 29
   }
 }
